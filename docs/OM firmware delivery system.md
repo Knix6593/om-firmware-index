@@ -1,6 +1,8 @@
-# Olympus / OM System firmware delivery system
+# Section #1: How the Update Request Works
 
-## Update service
+## For Cameras:
+
+### Update service link
 
 ```
 https://fw01.om-digitalsolutions.net/ww_inform/fcache.do
@@ -49,8 +51,7 @@ The service is an HTTP POST endpoint (a Java Struts application, per the write-u
 - `hard_code` is the 16-character device code described above (`OLYE143000000000` is `OLY` + `E` + `143`, the OM-1).
 - `firmware_version` is eight digits, the version the camera reports (`00001000` is 1.0). Sending 1.0 makes the server answer with whatever it currently offers for that model.
 - `<version>` appears to be the updater program's own version (`00001200` in an old example, `00005000` in a 2024 one); the source does not say.
-- `<hardwares>` can hold several `<hardware_info>` entries, so one request can ask about many models. The source's 2024 example asks about four (`E143`, `E134`, `E139`, `E074`). Only the first entry carries the `<default_languages>` list. The source's older example also has a second entry with `hard_code` `__OL102100000000`, which it does not explain.
-- The reply is XML and has to be parsed by the client.
+- `<hardwares>` can hold several `<hardware_info>` entries, so one request can ask about many models. The source's 2024 example asks about four (`E143`, `E134`, `E139`, `E074`). Only the first entry carries the `<default_languages>` list. The reply is XML and has to be parsed by the client.
 
 A command-line version from the same source (used after 1 April 2024), with the request saved as `all.xml`:
 
@@ -60,7 +61,11 @@ curl --ssl-no-revoke --user-agent "Olympus" --header "Content-Type: text/xml; Ch
 
 Before the move to `om-digitalsolutions.net`, the server accepted the same request at three paths on `fw01.olympus-imaging.com` (`/ww_inform/fcache.do`, `/ww_inform/firmware2.do`, and `/ww_inform/firmware.do`, which the source says exists but did not work). Whether the old host or the two other paths still respond is unconfirmed here. This project only queries `fcache.do` on the current host.
 
-## Filenames
+## For Lenses:
+
+## TO BE FILLED IN
+
+# Section #2: Anatomy of Firmware Filenames
 
 ```
 <maker>_<kind>_<model>_<version>_<field1>_<field2>.BIN
@@ -68,22 +73,21 @@ Before the move to `om-digitalsolutions.net`, the server accepted the same reque
 
 | Part | Format | Meaning |
 |---|---|---|
-| `maker` | `OLY`, `SAN`, `PRE` | Maker code; appears to follow the camera's main processor (see below) |
-| `kind` | one letter, `E` or `G` in the files seen | Hardware kind; `L` and `F` are possible values for other hardware (see below) |
-| `model` | 3 digits | Model number |
-| `version` | 4 digits | Firmware version (`1300` appears to mean 1.3) |
-| `field1`, `field2` | 4 characters each | Purpose unknown, often `0000` |
+| `maker` | `OLY`, `SAN`, `PRE` | Maker code. Corresponds to the Manufacturer/Designer of the camera. |
+| `kind` | `E`, `F`, `G`, `L`, `M`, `S` | Hardware kind.<br>`E`: Camera. Used for Internationally sold models.<br>`F`: Most likely flash units.<br>`G`: Camera. Used for models sold in certain regions, e.g. Olympus E-400, mju / STYLUS 500.<br>`L`: Lenses.<br>`M`: Stabilizer firmware. Usually part of the main camera binary. Only seen on firmware supplied for authorized repair centers.<br>`S`: Boot area firmware. Usually part of the main camera binary. Only seen on firmware supplied for authorized repair centers. |
+| `model` | 3 digits | Model number. e.g. `071` for Olympus XZ-1. |
+| `version` | 4 digits | Firmware version. The first two digits are the firmware version, while the last two digits are the build number. For example, `1301` means firmware version 1.3 build 01. |
+| `field1`, `field2` | 4 characters each | Unknown, often `0000` |
 
-Irregularities seen in the download test:
+Irregularities seen during the download test:
 
 - **`G` files from `E` requests:** E-510, E-3 and E-520 were requested with kind `E` and returned `OLY_G_…` filenames.
-- **Version mismatch:** for the SP-600 UZ, the reply says `1100` but the filename says `1101`.
 - **Double dot:** the VR-310 filename ends in `..bin`.
 - **Extension case:** both `.BIN` and `.bin` occur.
 
 For cameras, the **model ID** used in paths is usually the model number followed by `0`. Lens IDs do not follow this rule.
 
-## Download links
+## Section #3: Download links and the folder directory it carries
 
 ### Current, issued by the update service
 
@@ -99,44 +103,26 @@ The query string signs the link and limits how long it works.
 http://dl01.olympus-imaging.com/OLYMPUS_MASTER/FIRMWARES/<folder>/<model ID>/<filename>
 ```
 
-### Older, by maker (seen in a web archive for `SAN`)
+### Older, by maker
 
 ```
 http://dl01.olympus-imaging.com/OLYMPUS_MASTER/FIRMWARES/<maker>/<filename>
 ```
 
-Old links of both layouts were posted in the CHDK forum thread "Olympus FW analysis" (June 2008). The by-maker layout appears there for `PRE_E_001` to `PRE_E_006` (`/PRE/`), and later `PRE` models such as `PRE_E_007` use the by-folder layout (`0007/0070/`). The poster marked the `PRE_E_004` and `PRE_E_005` links (labelled FE-150 and FE-160) as broken. Whether either older layout is still live is unconfirmed.
+Old links of both layouts were posted in the CHDK forum thread "Olympus FW analysis" (June 2008). The by-maker layout appears there for `PRE_E_001` to `PRE_E_006` (`/PRE/`), and later `PRE` models such as `PRE_E_007` use the by-folder layout (`0007/0070/`). As these are olympus-imaging links, none are live.
 
 ## Folders
 
 | Folder | Contents | Associated maker code | Model IDs |
 |---|---|---|---|
-| `0001` | Mainly interchangeable-lens bodies and `OLY` compacts | `OLY` | Usually end in `0` |
-| `0002` | Compact and bridge cameras | `SAN` | Usually end in `0` |
-| `0003` | Four Thirds (ZUIKO DIGITAL) lenses and accessories | Unknown | Start with `0` |
-| `0004` | Micro Four Thirds (M.ZUIKO DIGITAL) lenses | Unknown | Start with `1` |
+| `0001` | Cameras Designed and Developed by Olympus | `OLY` | Usually end in `0` |
+| `0002` | Cameras Co-Designed and Produced by Sanyo | `SAN` | Usually end in `0` |
+| `0003` | Four Thirds (ZUIKO DIGITAL) lenses and accessories | `O` | Start with `0` |
+| `0004` | Micro Four Thirds (M.ZUIKO DIGITAL) lenses | `O` | Start with `1` |
 | `0005` | One entry indexed (FE-200) | Unknown | `0020` |
-| `0007` | Compact cameras | `PRE` | Usually end in `0` |
+| `0007` | Cameras Co-Designed and Produced by Premier | `PRE` | Usually end in `0` |
 
 The maker code pairings rest on a few examples and may have exceptions.
-
-### What the maker and kind codes may mean
-
-Based on CHDK forum threads ("Olympus FW analysis" and "Olympus e/mju/stylus series FW analysis") and the Photo-parts site, read on 6 December 2026. The project owner's reading is that the maker code names the maker of the camera's processor:
-
-| Code | Processor family | Evidence |
-|---|---|---|
-| `OLY` | Panasonic MN103 (AM33 core) | A thread poster says the `OLY_E_…` e/mju/stylus firmware is Panasonic AM33 code. Photo-parts lists an MN103 chip for the E-520. |
-| `SAN` | Sanyo (SX and EV series) | The threads do not mention `SAN`. Photo-parts lists Sanyo chips for the FE-130, FE-370, SP-570UZ and XZ-2, all `SAN` here. |
-| `PRE` | Zoran (ZR36xxx) | A thread poster ties the FE 2xx and 3xx series, including `PRE_E_008` (FE-210), to a Zoran-based design. Photo-parts lists ZR36 chips for the FE-210, FE-220, FE-310, T-100 and VR-310. |
-
-Neither the threads nor this document confirm that the letters stand for those companies. An exception candidate: Photo-parts shows a Zoran-numbered chip next to a Panasonic one for the XZ-1, which is `OLY`.
-
-**Kind.** In the e/mju/stylus thread (reply #30, 9 April 2009), a poster examining the E-1, E-500 and E-3 firmware found `F???????BIN` and `L???????BIN` names next to the firmware download functions and wrote that "these functions are for flash/strobe and lens update". Reading the names as `F` for flashguns and `L` for lenses is therefore the poster's interpretation, supported but not confirmed; the poster also guessed that the names might be used for card updates. A separate reply notes that block type `OL` marks lens firmware. None of this has been tested against the update service.
-
-The same thread (reply #38) says some Olympus cameras "with sanyo based processors", the SP and some FE models, can update firmware without Olympus Master, and describes card-update steps using a `dcolymp` folder.
-
-**Lenses.** Maker and kind remain unverified. `OLY` with kind `L` is the simplest guess; `SIG` and `TAM` are unverified candidates for third-party designs.
 
 ### `0003` and `0004`: lenses
 
@@ -147,17 +133,17 @@ Model IDs are four digits, and the last digit is not necessarily `0`.
 
 The split by lens system rests on the names in the indexed entries; `0003` also includes the EC-20 teleconverter. How lenses are identified to the update service, and how their filenames are built, is also unknown.
 
-## Index and download test (5 December 2026)
+## Section #4: Indexing the update server (2026/12/05-2026/12/08)
 
 | Folder | Indexed models | Information pages | Downloadable | Not downloadable | Not tested |
 |---|---|---|---|---|---|
 | `0001` | 76 | 187 | 64 | 12 | 0 |
-| `0002` | 33 | 44 | 15 | 18 | 0 |
+| `0002` | 34 | 45 | 16 | 18 | 0 |
 | `0003` | 20 | 32 | 0 | 0 | 20 |
 | `0004` | 25 | 44 | 0 | 0 | 25 |
 | `0005` | 1 | 2 | 0 | 0 | 1 |
 | `0007` | 20 | 21 | 18 | 2 | 0 |
-| **Total** | **175** | **330** | **97** | **32** | **46** |
+| **Total** | **176** | **331** | **98** | **32** | **46** |
 
 - **Method:** each model was requested from the update service, then the first 1 KB of the offered file was fetched and the reported size compared. Whole files were not downloaded.
 - **Failures:** in all 32 cases the service offered no file. This does not prove that no file exists, since the request code may be wrong. The E-420 stands out: its neighbours, E-410 and E-520, both download.
@@ -202,7 +188,7 @@ Two lens links add a hardware suffix to the ID, as in `1016_hw0001` and `1035_hw
 
 A changelog page being online doesn't mean the firmware is still offered.
 
-## Models by series
+## Section #5: Indexed Cameras
 
 **Download** shows the result of the test above: `Yes` means downloadable, `No` means no file was offered, and — means not tested. `Mirror ¶` means a file for the model was downloaded from the [unofficial mirror](https://ofu.infinityfreeapp.com/), not from OM's servers; it has not been checked against an official copy, and for these rows **Firmware filename** is the mirror's. A § marks a status set by the project author rather than by a test: only the Stylus 830 (`No §`) is left. A listed information page does not mean the firmware is still offered.
 
@@ -497,7 +483,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | T-100 | 2010 | 1.2 | Yes | `PRE_E_422_1200_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0007/4220/index02a.html) | `PRE_E422` |
 
 
-## Lenses and accessories
+## Section #6: Indexed Lenses
 
 Names, versions and links come from a saved copy of the [joint update service page](https://support.jp.omsystem.com/en/support/imsg/digicamera/download/software/firm/e1/), added 6 December 2026. Third-party lenses on that page are left out. None of these were download tested. Links are chosen as in the model tables. ‖ means the page states that the firmware download service was terminated.
 
@@ -560,11 +546,11 @@ Names, versions and links come from a saved copy of the [joint update service pa
 
 The page also lists the Extension Tube EX-25 and Tele Converter EC-14 at version 1.1, with no changelog link.
 
-## How to update firmware via memory card
+## Section #7: Updating your Firmware with a Memory Card
 
 For older cameras that use SD cards, the community sheet advises a card of 32 GB or smaller. It notes that the E-P2 needs FAT32 and 32 GB or smaller.
 
-### Cameras using a Panasonic MN103 CPU (`OLY`)
+### Cameras in the /OLY/ folder (ST20DC or MN103 CPU Family)
 
 1. Prepare your camera with a fully charged battery, an SD/xD/CF card, and your newly downloaded firmware file.
 2. Mount the SD/xD/CF card on your computer.
@@ -580,7 +566,7 @@ For older cameras that use SD cards, the community sheet advises a card of 32 GB
 12. Turn on your camera normally to check whether the firmware update succeeded.
 13. If your camera turns on normally, remove the firmware file from your card to prevent accidental installation.
 
-### Cameras using a Sanyo SX/EV series CPU (`SAN`)
+### Cameras in the /SAN/ folder (Sanyo SX/EV CPU Family)
 
 1. Prepare your camera with a fully charged battery, an SD/xD/CF card, and your newly downloaded firmware file.
 2. Mount the SD/xD/CF card on your computer.
