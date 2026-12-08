@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OM Firmware Index</title>
+<meta name="description" content="Browse Olympus / OM System camera firmware by series, model number, model identifier and release year.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>OM Firmware Index</h1>
+  <p class="sub">Olympus / OM System camera firmware, indexed by series, model number, model identifier and year. <span id="count"></span></p>
+</header>
+<main>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search name, identifier (OLY_E097), filename…" aria-label="Search">
+    <nav id="modes" aria-label="Browse mode">
+      <button data-mode="all" aria-pressed="true">All</button>
+      <button data-mode="series">Series</button>
+      <button data-mode="number">Model number</button>
+      <button data-mode="id">Identifier</button>
+      <button data-mode="year">Year</button>
+    </nav>
+    <div class="filters">
+      <label>Maker <select id="f-maker"><option value="">Any</option><option>OLY</option><option>SAN</option><option>PRE</option></select></label>
+      <label>Download <select id="f-status"><option value="">Any</option><option value="yes">Yes (official)</option><option value="mirror">Mirror</option><option value="no">No</option><option value="untested">Not tested</option></select></label>
+    </div>
+  </div>
+  <div id="results" aria-live="polite"></div>
+</main>
+<footer>
+  <p>Unofficial, independent research. Olympus and OM System are trademarks of their owners; this project is not affiliated with or endorsed by them. No firmware files are hosted here.</p>
+  <p>Rebranded models (FE / X / C): the OM servers serve only the firmware identified for the original model. What is pulled from them may not install on the rebranded camera.</p>
+  <p><a href="CREDITS.md">Credits</a> · <a href="SOURCES.md">Sources</a> · <a href="docs/OM firmware delivery system.md">Full reference (Markdown)</a></p>
+</footer>
+<script src="data/models.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
