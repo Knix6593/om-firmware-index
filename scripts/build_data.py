@@ -18,13 +18,13 @@ CODE = re.compile(r"`(OLY|SAN|PRE)_([A-Z])(\d{3})`\s*$")
 
 def parse():
     text = open(SRC, encoding="utf-8").read()
-    start = text.index("## Section #5: Indexed Cameras")
-    end = text.index("## Section #6: Indexed Lenses")
+    start = text.index("# Section #5: Indexed Cameras")
+    end = text.index("# Section #6: Indexed Lenses")
     series = None
     out = []
     for line in text[start:end].split("\n"):
-        if line.startswith("### "):
-            series = line[4:].strip()
+        if line.startswith("## "):
+            series = line[3:].strip()
             continue
         if not line.startswith("| ") or line.startswith("| Model |"):
             continue

@@ -87,9 +87,9 @@ Irregularities seen during the download test:
 
 For cameras, the **model ID** used in paths is usually the model number followed by `0`. Lens IDs do not follow this rule.
 
-## Section #3: Download links and the folder directory it carries
+# Section #3: Download links and the folder directory it carries
 
-### Current, issued by the update service
+## Current, issued by the update service
 
 ```
 https://dl01.om-digitalsolutions.net/OMDS/FIRMWARES/<folder>/<model ID>/<filename>?Expires=…&Signature=…&Key-Pair-Id=…
@@ -97,13 +97,13 @@ https://dl01.om-digitalsolutions.net/OMDS/FIRMWARES/<folder>/<model ID>/<filenam
 
 The query string signs the link and limits how long it works.
 
-### Older, by folder
+## Older, by folder
 
 ```
 http://dl01.olympus-imaging.com/OLYMPUS_MASTER/FIRMWARES/<folder>/<model ID>/<filename>
 ```
 
-### Older, by maker
+## Older, by maker
 
 ```
 http://dl01.olympus-imaging.com/OLYMPUS_MASTER/FIRMWARES/<maker>/<filename>
@@ -133,7 +133,7 @@ Model IDs are four digits, and the last digit is not necessarily `0`.
 
 The split by lens system rests on the names in the indexed entries; `0003` also includes the EC-20 teleconverter. How lenses are identified to the update service, and how their filenames are built, is also unknown.
 
-## Section #4: Indexing the update server (2026/12/05-2026/12/08)
+# Section #4: Indexing the update server (2026/12/05-2026/12/08)
 
 | Folder | Indexed models | Information pages | Downloadable | Not downloadable | Not tested |
 |---|---|---|---|---|---|
@@ -151,7 +151,7 @@ The split by lens system rests on the names in the indexed entries; `0003` also 
 - **Counted as indexed:** OM-1 Mark II, OM-3, OM-5 Mark II, TG-4 and TG-7 are included in the `0001` counts, and as downloadable. Their firmware was downloadable after later testing with the download tool. The scan did not find their changelogs: the first three use `/dslr/` links, the TG-7 a `/compact/` link, and the scan missed the TG-4 because its latest information page is `index20a`. The information page count includes one page each that the official site links for them: the TG-4's `index20a`, the OM-1 Mark II's `index03a`, the OM-3's `index01a`, the OM-5 Mark II's `index01a` and the TG-7's `index01a`. Earlier pages for these models, if any, are not counted.
 - **Counting:** an information page is not the same as a firmware release.
 
-### Cameras with downloadable firmware
+## Cameras with downloadable firmware
 
 Counted as rows in the model tables below (one firmware code each, except FE-200, whose code is unknown). A row can cover several camera names, and some names have two rows.
 
@@ -188,7 +188,7 @@ Two lens links add a hardware suffix to the ID, as in `1016_hw0001` and `1035_hw
 
 A changelog page being online doesn't mean the firmware is still offered.
 
-## Section #5: Indexed Cameras
+# Section #5: Indexed Cameras
 
 **Download** shows the result of the test above: `Yes` means downloadable, `No` means no file was offered, and — means not tested. `Mirror ¶` means a file for the model was downloaded from the [unofficial mirror](https://ofu.infinityfreeapp.com/), not from OM's servers; it has not been checked against an official copy, and for these rows **Firmware filename** is the mirror's. A § marks a status set by the project author rather than by a test: only the Stylus 830 (`No §`) is left. A listed information page does not mean the firmware is still offered.
 
@@ -198,33 +198,33 @@ The spreadsheet states that direct firmware downloads stopped being available on
 
 Within each series, models are listed in order of release year, then by model number. **Year** is the year the model was first announced or marketed. Where the year could be checked against press coverage (Olympus or OM System press releases as reported by dpreview, Imaging Resource, PetaPixel and similar outlets) it was; the rest comes from [Camera-wiki](https://camera-wiki.org/wiki/Olympus) and the "Olympus Cameras with Photo Samples" list, which agreed wherever both had the model. — means no year was found (TG-2 Limited, the TG-5 Kouichirou Edition and FE-330), and those rows are placed by model number. Years do not always follow model numbers: for example the μ840 (`OLY_E052`) was announced in January 2008, after several higher-numbered models. Lens and accessory tables are not dated or reordered.
 
-### Reading the "Maker and model" column
+## Reading the "Maker and model" column
 
 `OLY_E097` means maker `OLY`, kind `E`, model `097`, matching the start of a firmware filename (written there as `OLY_E_097`). In the downloader, type `OLY:E097` or `SAN:E531`.
 
 Most values were first inferred: the maker from the folder, and the model from the community spreadsheet's card filename or the model ID. Treat them as confirmed only where Download is `Yes`.
 
-### OM-1 Series
+## OM-1 Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
 | OM-1 Mark I | 2022 | 1.9 | Yes | `OLY_E_143_1900_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/dslr/1430/v1900/ENU/index09a.html) | `OLY_E143` |
 | OM-1 Mark II | 2024 | 1.3 | Yes | `OLY_E_146_1300_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/dslr/1460/v1300/ENU/index03a.html) | `OLY_E146` |
 
-### OM-3 Series
+## OM-3 Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
 | OM-3 | 2025 | 1.1 | Yes | `OLY_E_147_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/dslr/1470/v1100/ENU/index01a.html) | `OLY_E147` |
 
-### OM-5 Series
+## OM-5 Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
 | OM-5 Mark I | 2022 | 1.2 | Yes | `OLY_E_144_1200_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/dslr/1440/v1200/ENU/index02a.html) | `OLY_E144` |
 | OM-5 Mark II | 2025 | 1.1 | Yes | `OLY_E_148_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/dslr/1480/v1100/ENU/index01a.html) | `OLY_E148` |
 
-### E-M1 Series
+## E-M1 Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -233,7 +233,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | E-M1X | 2019 | 2.4 | Yes | `OLY_E_134_2400_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1340/index24a.html) | `OLY_E134` |
 | E-M1 Mark III | 2020 | 1.6 | Yes | `OLY_E_139_1600_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1390/index06a.html) | `OLY_E139` |
 
-### E-M5 Series
+## E-M5 Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -241,7 +241,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | E-M5 Mark II | 2015 | 4.1 | Yes | `OLY_E_118_4100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1180/index41a.html) | `OLY_E118` |
 | E-M5 Mark III | 2019 | 1.7 | Yes | `OLY_E_137_1700_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1370/index07a.html) | `OLY_E137` |
 
-### E-M10 Series
+## E-M10 Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -250,7 +250,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | E-M10 Mark III | 2017 | 1.2 | Yes | `OLY_E_130_1200_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1300/index02a.html) | `OLY_E130` |
 | E-M10 Mark IV | 2020 | 1.1 | Yes | `OLY_E_140_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1400/index01a.html) | `OLY_E140` |
 
-### PEN
+## PEN
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -261,7 +261,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | PEN-F | 2016 | 3.1 | Yes | `OLY_E_122_3101_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1220/index31a.html) | `OLY_E122` |
 | E-P7 | 2021 | 1.1 | Yes | `OLY_E_142_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1420/index01a.html) | `OLY_E142` |
 
-### PEN Lite
+## PEN Lite
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -275,20 +275,20 @@ Most values were first inferred: the maker from the folder, and the model from t
 | E-PL8 | 2016 | 1.1 | Yes | `OLY_E_126_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1260/index01a.html) | `OLY_E126` |
 | E-PL9 | 2018 | 1.1 | Yes | `OLY_E_133_1101_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1330/index01a.html) | `OLY_E133` |
 
-### PEN Mini
+## PEN Mini
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
 | E-PM1 | 2011 | 1.6 | Yes | `OLY_E_087_1600_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0870/index06a.html) | `OLY_E087` |
 | E-PM2 | 2012 | 1.6 | Yes | `OLY_E_101_1600_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1010/index06a.html) | `OLY_E101` |
 
-### AIR
+## AIR
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
 | AIR A01 | 2015 | 1.4 | Yes | `OLY_E_117_1400_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1170/index04a.html) | `OLY_E117` |
 
-### E System DSLR
+## E System DSLR
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -306,7 +306,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | E-600 | — | — | No | — |  | `OLY_E073` |
 | E-5 | 2010 | 1.3 | Yes | `OLY_E_079_1300_0000_0000.BIN` | [link](https://support.jp.omsystem.com/en/support/imsg/digicamera/download/software/firm/e1/e5.html) | `OLY_E079` |
 
-### μ / STYLUS
+## μ / STYLUS
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -347,7 +347,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | µ TOUGH-6020 / STYLUS TOUGH-6020 | 2010 | 1.1 | Yes | `OLY_E_076_1106_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0760/index01a.html) | `OLY_E076` |
 | µ TOUGH-8010 / STYLUS TOUGH-8010 | 2010 | 1.1 | Yes | `OLY_E_077_1106_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0770/index01a.html) | `OLY_E077` |
 
-### Tough (TG)
+## Tough (TG)
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -362,7 +362,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | TG-5 工一郎 (Kouichirou Edition) | — | 1.3 | Yes | `OLY_E_132_1300_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1320/index03a.html) | `OLY_E132` |
 | TG-7 | 2023 | 1.1 | Yes | `OLY_E_145_1103_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/compact/1450/v1100/ENU/index01a.html) | `OLY_E145` |
 
-### XZ Series
+## XZ Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -370,13 +370,13 @@ Most values were first inferred: the maker from the folder, and the model from t
 | XZ-2 | 2012 | 1.3 | Yes | `SAN_E_531_1300_0000_0000.bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/5310/index03a.html) | `SAN_E531` |
 | XZ-10 | 2013 | 1.1 | Yes | `SAN_E_546_1101_0000_0000.bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/5460/index01a.html) | `SAN_E546` |
 
-### STYLUS Series
+## STYLUS Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
 | STYLUS 1 | 2013 | 2.0 | Yes | `OLY_E_111_2004_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1110/index20a.html) | `OLY_E111` |
 
-### SZ Series
+## SZ Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -384,7 +384,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | SZ-14 | 2012 | 1.1 | Yes | `SAN_E_519_1100_0000_0000.bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/5190/index01a.html) | `SAN_E519` |
 | SZ-12 | 2012 | 1.1 | Yes | `SAN_E_541_1100_0000_0000.bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/5410/index01a.html) | `SAN_E541` |
 
-### SP Series
+## SP Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -400,7 +400,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | SP-565UZ | 2008 | 1.1 | Yes | `SAN_E_374_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/3740/index01a.html) | `SAN_E374` |
 | SP-600 UZ | 2010 | 1.1 | Yes | `SAN_E_432_1101_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/4320/index01a.html) | `SAN_E432` |
 
-### FE / X / C Series
+## FE / X / C Series
 
 > **Rebrands.** OM's servers serve this firmware under the name the update service identifies (FE here). The same camera sold as an X-series model (or under another rebrand) has not been tested, and a file pulled from the servers may not install on it. Rebranded names come from the [Camera-wiki list of Olympus cameras](https://camera-wiki.org/wiki/Olympus), not from OM's servers.
 
@@ -433,20 +433,20 @@ Most values were first inferred: the maker from the folder, and the model from t
 | FE-47 / X-43 | 2010 | 1.1 | Yes | `PRE_E_424_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0007/4240/index01a.html) | `PRE_E424` |
 | FE-4020 / X-940 | 2010 | 1.1 | Yes | `PRE_E_438_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0007/4380/index01a.html) | `PRE_E438` |
 
-### VR Series
+## VR Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
 | VR-310 | 2011 | 1.1 | Yes | `PRE_E_482_1102_0000_0000..bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0007/4820/index01a.html) | `PRE_E482` |
 | VR-320 | 2011 | 1.1 | Yes | `PRE_E_484_1101_0000_0000.bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0007/4840/index01a.html) | `PRE_E484` |
 
-### VH Series
+## VH Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
 | VH-520 | 2013 | 1.1 | Yes | `PRE_E_556_1101_0000_0000.bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0007/5560/index01a.html) | `PRE_E556` |
 
-### Camedia Series
+## Camedia Series
 
 > **Rebrands.** OM's servers serve this firmware under the name the update service identifies (for example C or D). The same camera sold as an X-series model (or under another rebrand) has not been tested, and a file pulled from the servers may not install on it. Rebranded names come from the [Camera-wiki list of Olympus cameras](https://camera-wiki.org/wiki/Olympus), not from OM's servers. The X-1 (`OLY_E005`) is a regional twin of the C-50 Zoom (`OLY_E004`): it came out in the same year (2002) but uses different firmware.
 
@@ -468,7 +468,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | C-480 Zoom / D-545 Zoom / X-550 | 2005 | 1.2* | No | — | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/2360/index02a.html) | `SAN_E236` |
 | C-55 Zoom / C-5500 Zoom | 2005 | 1.2* | No | — | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/2500/index02a.html) | `SAN_E250` |
 
-### IR Series
+## IR Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -476,18 +476,18 @@ Most values were first inferred: the maker from the folder, and the model from t
 | IR-500 | 2004 | 1.3* | No | — | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/2510/index03a.html) | `SAN_E251` |
 | IR-300 | 2005 | 1.3* | No | — | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/2430/index03a.html) | `SAN_E243` |
 
-### Other models
+## Other models
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
 | T-100 | 2010 | 1.2 | Yes | `PRE_E_422_1200_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0007/4220/index02a.html) | `PRE_E422` |
 
 
-## Section #6: Indexed Lenses
+# Section #6: Indexed Lenses
 
 Names, versions and links come from a saved copy of the [joint update service page](https://support.jp.omsystem.com/en/support/imsg/digicamera/download/software/firm/e1/), added 6 December 2026. Third-party lenses on that page are left out. None of these were download tested. Links are chosen as in the model tables. ‖ means the page states that the firmware download service was terminated.
 
-### Micro Four Thirds
+## Micro Four Thirds
 
 | Lens or accessory | Version | Information page | Folder and ID |
 |---|---|---|---|
@@ -521,7 +521,7 @@ Names, versions and links come from a saved copy of the [joint update service pa
 | M.ZUIKO DIGITAL ED 75mm F1.8 | 1.2 | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0004/1015/index02a.html) | `0004/1015` |
 | M.ZUIKO DIGITAL ED 300mm F4.0 IS PRO | 1.6 | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0004/1024/index06a.html) | `0004/1024` |
 
-### Four Thirds
+## Four Thirds
 
 | Lens or accessory | Version | Information page | Folder and ID |
 |---|---|---|---|
@@ -546,11 +546,11 @@ Names, versions and links come from a saved copy of the [joint update service pa
 
 The page also lists the Extension Tube EX-25 and Tele Converter EC-14 at version 1.1, with no changelog link.
 
-## Section #7: Updating your Firmware with a Memory Card
+# Section #7: Updating your Firmware with a Memory Card
 
 For older cameras that use SD cards, the community sheet advises a card of 32 GB or smaller. It notes that the E-P2 needs FAT32 and 32 GB or smaller.
 
-### Cameras in the /OLY/ folder (ST20DC or MN103 CPU Family)
+## Cameras in the /OLY/ folder (ST20DC or MN103 CPU Family)
 
 1. Prepare your camera with a fully charged battery, an SD/xD/CF card, and your newly downloaded firmware file.
 2. Mount the SD/xD/CF card on your computer.
@@ -566,7 +566,7 @@ For older cameras that use SD cards, the community sheet advises a card of 32 GB
 12. Turn on your camera normally to check whether the firmware update succeeded.
 13. If your camera turns on normally, remove the firmware file from your card to prevent accidental installation.
 
-### Cameras in the /SAN/ folder (Sanyo SX/EV CPU Family)
+## Cameras in the /SAN/ folder (Sanyo SX/EV CPU Family)
 
 1. Prepare your camera with a fully charged battery, an SD/xD/CF card, and your newly downloaded firmware file.
 2. Mount the SD/xD/CF card on your computer.
@@ -586,7 +586,7 @@ For older cameras that use SD cards, the community sheet advises a card of 32 GB
 
 The Sanyo CPU steps were verified with the Olympus XZ-2.
 
-## References
+# References
 
 - [Joint update service for Interchangeable Lens Cameras](https://support.jp.omsystem.com/en/support/imsg/digicamera/download/software/firm/e1/) (OM Digital Solutions): official list of versions and changelog links for bodies and lenses. In a saved copy checked on 6 December 2026, the versions and links for the bodies it shares with this document matched.
 - [Download Files: Software, Firmware, Drivers](https://support.jp.omsystem.com/en/support/imsg/digicamera/download/software/) (OM Digital Solutions): official download index. In a saved copy checked on 6 December 2026, the versions and changelog links for all 18 compacts listed (STYLUS 1, XZ, SZ, TG, VH and VR) matched this document.
@@ -594,7 +594,7 @@ The Sanyo CPU steps were verified with the Olympus XZ-2.
 - [Olympus cameras](https://camera-wiki.org/wiki/Olympus) and [Olympus Stylus µ digital cameras](https://camera-wiki.org/wiki/Olympus_Stylus_%C2%B5_digital_cameras) (Camera-wiki.org): regional names and rebrands, used for the combined model names (saved copies read on 7 December 2026).
 - [Olympus/OM System unofficial firmware download](https://ofu.infinityfreeapp.com/): unofficial third-party mirror; its files seen so far keep the original naming scheme.
 
-## Credits
+# Credits
 
 - [Firmware updates for OM and EM cameras, Mu-43, page 4](https://www.mu-43.com/threads/firmware-updates-for-om-and-em-cameras-january-2023.118773/page-4#post-1727753): a related post listed in the community spreadsheet.
 - [Firmware updates for OM and EM cameras, Mu-43, page 6](https://www.mu-43.com/threads/firmware-updates-for-om-and-em-cameras-january-2023.118773/page-6#post-1837553): the post the community spreadsheet gives for the Linux shell script that downloads firmware.
@@ -603,7 +603,7 @@ The Sanyo CPU steps were verified with the Olympus XZ-2.
 - **archivero**: provided mirrors of firmware for certain camera models, such as the E-330 and E-400, on the unofficial firmware download site.
 - **Michael Selig**: author of the original Linux shell script for downloading Olympus firmware (dated February 2026 in its header).
 
-### How the original script works
+## How the original script works
 
 This description comes from the script itself.
 
