@@ -196,7 +196,7 @@ Where Download is `Yes`, **Version** is the one reported by the update service. 
 
 The spreadsheet states that direct firmware downloads stopped being available on 20 December 2025. The update service still issued working links in the test above.
 
-Within each series, models are listed in order of release year, then by model number. **Year** is the year the model was first announced or marketed. Where the year could be checked against press coverage (Olympus or OM System press releases as reported by dpreview, Imaging Resource, PetaPixel and similar outlets) it was; the rest comes from [Camera-wiki](https://camera-wiki.org/wiki/Olympus) and the "Olympus Cameras with Photo Samples" list, which agreed wherever both had the model. — means no year was found (TG-2 Limited, the TG-5 Kouichirou Edition and FE-330), and those rows are placed by model number. Years do not always follow model numbers: for example the μ840 (`OLY_E052`) was announced in January 2008, after several higher-numbered models. Lens and accessory tables are not dated or reordered.
+Within each series, models are listed in order of release year, then by model number. **Year** is the year the model was first announced or marketed. Where the year could be checked against press coverage (Olympus or OM System press releases as reported by dpreview, Imaging Resource, PetaPixel and similar outlets) it was; the rest comes from [Camera-wiki](https://camera-wiki.org/wiki/Olympus) and the "Olympus Cameras with Photo Samples" list, which agreed wherever both had the model. — means no year was found (FE-330), and that row is placed by model number. Years do not always follow model numbers: for example the μ840 (`OLY_E052`) was announced in January 2008, after several higher-numbered models. Lens and accessory tables are not dated or reordered.
 
 ## Reading the "Maker and model" column
 
@@ -303,7 +303,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | E-520 | 2008 | 1.1 | Yes | `OLY_G_059_1101_0001_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0590/index01a.html) | `OLY_E059` |
 | E-30 | 2008 | 1.1 | Yes | `OLY_E_060_1101_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0600/index01a.html) | `OLY_E060` |
 | E-620 | 2009 | — | No | — |  | `OLY_E064` |
-| E-600 | — | — | No | — |  | `OLY_E073` |
+| E-600 | 2009 | — | No | — |  | `OLY_E073` |
 | E-5 | 2010 | 1.3 | Yes | `OLY_E_079_1300_0000_0000.BIN` | [link](https://support.jp.omsystem.com/en/support/imsg/digicamera/download/software/firm/e1/e5.html) | `OLY_E079` |
 
 ## μ / STYLUS
@@ -355,11 +355,11 @@ Most values were first inferred: the maker from the folder, and the model from t
 | TG-1 | 2012 | 1.1 | Yes | `OLY_E_095_1101_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0950/index01a.html) | `OLY_E095` |
 | TG-2 | 2013 | 1.1 | Yes | `OLY_E_106_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1060/index01a.html) | `OLY_E106` |
 | TG-630 | 2013 | 1.1 | Yes | `OLY_E_107_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1070/index01a.html) | `OLY_E107` |
-| TG-2 Limited | — | 1.1 | Yes | `OLY_E_110_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1100/index01a.html) | `OLY_E110` |
+| TG-2 Limited | 2013 | 1.1 | Yes | `OLY_E_110_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1100/index01a.html) | `OLY_E110` |
 | TG-4 | 2015 | 2.0 | Yes | `OLY_E_121_2000_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1210/index20a.html) | `OLY_E121` |
 | TG-Tracker | 2016 | 1.2 | Yes | `SAN_E_590_1200_0000_0000.bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/5900/index02a.html) | `SAN_E590` |
 | TG-5 | 2017 | 1.1 | Yes | `OLY_E_129_1101_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1290/index01a.html) | `OLY_E129` |
-| TG-5 工一郎 (Kouichirou Edition) | — | 1.3 | Yes | `OLY_E_132_1300_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1320/index03a.html) | `OLY_E132` |
+| TG-5 工一郎 (Kouichirou Edition) | 2017 | 1.3 | Yes | `OLY_E_132_1300_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1320/index03a.html) | `OLY_E132` |
 | TG-7 | 2023 | 1.1 | Yes | `OLY_E_145_1103_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/compact/1450/v1100/ENU/index01a.html) | `OLY_E145` |
 
 ## XZ Series
