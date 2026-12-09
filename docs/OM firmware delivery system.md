@@ -370,7 +370,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | XZ-2 | 2012 | 1.3 | Yes | `SAN_E_531_1300_0000_0000.bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/5310/index03a.html) | `SAN_E531` |
 | XZ-10 | 2013 | 1.1 | Yes | `SAN_E_546_1101_0000_0000.bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/5460/index01a.html) | `SAN_E546` |
 
-## Stylus 1
+## STYLUS 1
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
