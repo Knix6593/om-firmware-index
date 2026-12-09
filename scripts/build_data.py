@@ -43,7 +43,7 @@ def parse():
         if code and num is not None and f"E{num:03d}" in FROM_MANUALS and maker == "OLY":
             source = "Olympus service manual"
         elif code and maker == "OLY" and f"E{num:03d}" in FROM_2010_LIST:
-            source = "2010 updater model list"
+            source = "oly-fw-tools link list"
         elif "‡" in fname:
             source = "Old olympus-imaging.com link (CHDK forum)"
         elif status == "mirror":
