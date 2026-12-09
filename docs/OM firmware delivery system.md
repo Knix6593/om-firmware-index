@@ -395,7 +395,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | SP-320 | 2006 | 1.1* | No | — | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/3180/index01a.html) | `SAN_E318` |
 | SP-510UZ | 2006 | 1.2* | No | — | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/3220/index02a.html) | `SAN_E322` |
 | SP-550UZ | 2007 | 1.1 | Yes | `SAN_E_321_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/3210/index01a.html) | `SAN_E321` |
-| SP-560UZ | 2007 | 3.1 | Yes | `SAN_E_355_3100_0000_0000.BIN` | — | `SAN_E355` |
+| SP-560UZ | 2007 | 3.1 | Yes | `SAN_E_355_3100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/3550/index31a.html) | `SAN_E355` |
 | SP-570UZ | 2008 | 1.1 | Yes | `SAN_E_364_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/3640/index01a.html) | `SAN_E364` |
 | SP-565UZ | 2008 | 1.1 | Yes | `SAN_E_374_1100_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/3740/index01a.html) | `SAN_E374` |
 | SP-600 UZ | 2010 | 1.1 | Yes | `SAN_E_432_1101_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/4320/index01a.html) | `SAN_E432` |
