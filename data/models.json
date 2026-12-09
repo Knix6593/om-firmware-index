@@ -55,7 +55,7 @@
     "OM-3"
    ],
    "name": "OM-3",
-   "series": "OM-3 Series",
+   "series": "OM-3",
    "year": 2025,
    "version": "1.1",
    "version_inferred": false,
@@ -1976,7 +1976,7 @@
     "STYLUS 1"
    ],
    "name": "STYLUS 1",
-   "series": "STYLUS Series",
+   "series": "Stylus 1",
    "year": 2013,
    "version": "2.0",
    "version_inferred": false,

@@ -211,7 +211,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | OM-1 Mark I | 2022 | 1.9 | Yes | `OLY_E_143_1900_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/dslr/1430/v1900/ENU/index09a.html) | `OLY_E143` |
 | OM-1 Mark II | 2024 | 1.3 | Yes | `OLY_E_146_1300_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/dslr/1460/v1300/ENU/index03a.html) | `OLY_E146` |
 
-## OM-3 Series
+## OM-3
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
@@ -370,7 +370,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | XZ-2 | 2012 | 1.3 | Yes | `SAN_E_531_1300_0000_0000.bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/5310/index03a.html) | `SAN_E531` |
 | XZ-10 | 2013 | 1.1 | Yes | `SAN_E_546_1101_0000_0000.bin` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0002/5460/index01a.html) | `SAN_E546` |
 
-## STYLUS Series
+## Stylus 1
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
