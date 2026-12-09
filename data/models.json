@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "count": 159,
   "source_file": "docs/OM firmware delivery system.md"
  },
@@ -1021,13 +1021,13 @@
    "name": "μ-mini DIGITAL / STYLUS V (Verve)",
    "series": "μ / STYLUS",
    "year": 2004,
-   "version": "1.1*",
-   "version_inferred": true,
+   "version": "1.1",
+   "version_inferred": false,
    "status": "no",
    "status_set_by_author": false,
-   "filename": "",
+   "filename": "OLY_E_024_1100_0000_0000.BIN",
    "info_page": "https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0240/index01a.html",
-   "source": "OM update service"
+   "source": "Old olympus-imaging.com link (CHDK forum)"
   },
   {
    "id": "OLY_E028",
@@ -1043,13 +1043,13 @@
    "name": "μ500 / μ40 / STYLUS 500",
    "series": "μ / STYLUS",
    "year": 2004,
-   "version": "1.1*",
-   "version_inferred": true,
+   "version": "1.1",
+   "version_inferred": false,
    "status": "no",
    "status_set_by_author": false,
-   "filename": "",
+   "filename": "OLY_E_028_1101_0000_0000.BIN",
    "info_page": "https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0280/index01a.html",
-   "source": "OM update service"
+   "source": "Old olympus-imaging.com link (CHDK forum)"
   },
   {
    "id": "OLY_E031",
@@ -1085,13 +1085,13 @@
    "name": "μ800 / STYLUS 800",
    "series": "μ / STYLUS",
    "year": 2005,
-   "version": "1.2*",
-   "version_inferred": true,
+   "version": "1.2",
+   "version_inferred": false,
    "status": "no",
    "status_set_by_author": false,
-   "filename": "",
+   "filename": "OLY_E_032_1200_0000_0000.BIN",
    "info_page": "https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0320/index02a.html",
-   "source": "OM update service"
+   "source": "Old olympus-imaging.com link (CHDK forum)"
   },
   {
    "id": "OLY_E034",
@@ -1106,13 +1106,13 @@
    "name": "μ600 / STYLUS 600",
    "series": "μ / STYLUS",
    "year": 2005,
-   "version": "1.1*",
-   "version_inferred": true,
+   "version": "1.1",
+   "version_inferred": false,
    "status": "no",
    "status_set_by_author": false,
-   "filename": "",
+   "filename": "OLY_E_034_1100_0000_0000.BIN",
    "info_page": "https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0340/index01a.html",
-   "source": "OM update service"
+   "source": "Old olympus-imaging.com link (CHDK forum)"
   },
   {
    "id": "OLY_E037",
@@ -1127,13 +1127,13 @@
    "name": "μ720SW / STYLUS 720SW",
    "series": "μ / STYLUS",
    "year": 2006,
-   "version": "1.1*",
-   "version_inferred": true,
+   "version": "1.1",
+   "version_inferred": false,
    "status": "no",
    "status_set_by_author": false,
-   "filename": "",
+   "filename": "OLY_E_037_1100_0000_0000.BIN",
    "info_page": "https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0370/index01a.html",
-   "source": "OM update service"
+   "source": "Old olympus-imaging.com link (CHDK forum)"
   },
   {
    "id": "OLY_E039",
@@ -1150,13 +1150,13 @@
    "name": "μ710 / μ700 / STYLUS 710 / STYLUS 700",
    "series": "μ / STYLUS",
    "year": 2006,
-   "version": "1.1*",
-   "version_inferred": true,
+   "version": "1.1",
+   "version_inferred": false,
    "status": "no",
    "status_set_by_author": false,
-   "filename": "",
+   "filename": "OLY_E_039_1102_0000_0000.BIN",
    "info_page": "https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0390/index01a.html",
-   "source": "OM update service"
+   "source": "Old olympus-imaging.com link (CHDK forum)"
   },
   {
    "id": "OLY_E043",
@@ -3067,13 +3067,13 @@
    "name": "C-470 Zoom / D-590 Zoom / X-500",
    "series": "Camedia Series",
    "year": 2004,
-   "version": "1.1*",
-   "version_inferred": true,
+   "version": "1.1",
+   "version_inferred": false,
    "status": "no",
    "status_set_by_author": false,
-   "filename": "",
+   "filename": "OLY_E_026_1100_0000_0000.BIN",
    "info_page": "https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/0260/index01a.html",
-   "source": "OM update service"
+   "source": "Old olympus-imaging.com link (CHDK forum)"
   },
   {
    "id": "SAN_E228",
