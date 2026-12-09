@@ -956,7 +956,7 @@
     "STYLUS 400"
    ],
    "name": "μ400 / STYLUS 400",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2003,
    "version": "",
    "version_inferred": false,
@@ -977,7 +977,7 @@
     "STYLUS 300"
    ],
    "name": "μ300 / STYLUS 300",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2003,
    "version": "",
    "version_inferred": false,
@@ -998,7 +998,7 @@
     "STYLUS 410"
    ],
    "name": "μ410 / STYLUS 410",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2004,
    "version": "",
    "version_inferred": false,
@@ -1019,7 +1019,7 @@
     "STYLUS V (Verve)"
    ],
    "name": "μ-mini DIGITAL / STYLUS V (Verve)",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2004,
    "version": "1.1",
    "version_inferred": false,
@@ -1041,7 +1041,7 @@
     "STYLUS 500"
    ],
    "name": "μ500 / μ40 / STYLUS 500",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2004,
    "version": "1.1",
    "version_inferred": false,
@@ -1062,7 +1062,7 @@
     "STYLUS VS (Verve S)"
    ],
    "name": "μ-mini DIGITAL S / STYLUS VS (Verve S)",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2005,
    "version": "",
    "version_inferred": false,
@@ -1083,7 +1083,7 @@
     "STYLUS 800"
    ],
    "name": "μ800 / STYLUS 800",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2005,
    "version": "1.2",
    "version_inferred": false,
@@ -1104,7 +1104,7 @@
     "STYLUS 600"
    ],
    "name": "μ600 / STYLUS 600",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2005,
    "version": "1.1",
    "version_inferred": false,
@@ -1125,7 +1125,7 @@
     "STYLUS 720SW"
    ],
    "name": "μ720SW / STYLUS 720SW",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2006,
    "version": "1.1",
    "version_inferred": false,
@@ -1148,7 +1148,7 @@
     "STYLUS 700"
    ],
    "name": "μ710 / μ700 / STYLUS 710 / STYLUS 700",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2006,
    "version": "1.1",
    "version_inferred": false,
@@ -1171,7 +1171,7 @@
     "STYLUS 750"
    ],
    "name": "μ740 / μ750 / STYLUS 740 / STYLUS 750",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2006,
    "version": "",
    "version_inferred": false,
@@ -1192,7 +1192,7 @@
     "STYLUS 725SW"
    ],
    "name": "μ725SW / STYLUS 725SW",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2006,
    "version": "1.0",
    "version_inferred": false,
@@ -1213,7 +1213,7 @@
     "STYLUS 810"
    ],
    "name": "μ810 / STYLUS 810",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2006,
    "version": "1.1*",
    "version_inferred": true,
@@ -1234,7 +1234,7 @@
     "STYLUS 730"
    ],
    "name": "μ730 / STYLUS 730",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2006,
    "version": "1.0*",
    "version_inferred": true,
@@ -1255,7 +1255,7 @@
     "STYLUS 770SW"
    ],
    "name": "μ770SW / STYLUS 770SW",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2007,
    "version": "1.1",
    "version_inferred": false,
@@ -1276,7 +1276,7 @@
     "STYLUS 760"
    ],
    "name": "μ760 / STYLUS 760",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2007,
    "version": "1.1",
    "version_inferred": false,
@@ -1297,7 +1297,7 @@
     "STYLUS 780"
    ],
    "name": "μ780 / STYLUS 780",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2007,
    "version": "1.1",
    "version_inferred": false,
@@ -1318,7 +1318,7 @@
     "STYLUS 790SW"
    ],
    "name": "μ790SW / STYLUS 790SW",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2007,
    "version": "1.1",
    "version_inferred": false,
@@ -1339,7 +1339,7 @@
     "STYLUS 795SW"
    ],
    "name": "μ795SW / STYLUS 795SW",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2007,
    "version": "1.0",
    "version_inferred": false,
@@ -1360,7 +1360,7 @@
     "STYLUS 830"
    ],
    "name": "μ830 / STYLUS 830",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2007,
    "version": "1.0",
    "version_inferred": false,
@@ -1381,7 +1381,7 @@
     "STYLUS 1200"
    ],
    "name": "μ1200 / STYLUS 1200",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2007,
    "version": "1.1",
    "version_inferred": false,
@@ -1402,7 +1402,7 @@
     "STYLUS 840"
    ],
    "name": "μ840 / STYLUS 840",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2008,
    "version": "1.2",
    "version_inferred": false,
@@ -1423,7 +1423,7 @@
     "STYLUS 1020"
    ],
    "name": "μ1020 / STYLUS 1020",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2008,
    "version": "1.2",
    "version_inferred": false,
@@ -1444,7 +1444,7 @@
     "STYLUS 1010"
    ],
    "name": "μ1010 / STYLUS 1010",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2008,
    "version": "1.2",
    "version_inferred": false,
@@ -1465,7 +1465,7 @@
     "STYLUS 1030SW"
    ],
    "name": "μ1030SW / STYLUS 1030SW",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2008,
    "version": "1.2",
    "version_inferred": false,
@@ -1486,7 +1486,7 @@
     "STYLUS 850SW"
    ],
    "name": "μ850SW / STYLUS 850SW",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2008,
    "version": "1.2",
    "version_inferred": false,
@@ -1507,7 +1507,7 @@
     "STYLUS 1050SW"
    ],
    "name": "μ1050SW / STYLUS 1050SW",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2008,
    "version": "1.1",
    "version_inferred": false,
@@ -1528,7 +1528,7 @@
     "STYLUS 1060"
    ],
    "name": "μ1060 / STYLUS 1060",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2008,
    "version": "1.2",
    "version_inferred": false,
@@ -1549,7 +1549,7 @@
     "STYLUS 1040"
    ],
    "name": "μ1040 / STYLUS 1040",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2008,
    "version": "1.1",
    "version_inferred": false,
@@ -1570,7 +1570,7 @@
     "STYLUS TOUGH-6000"
    ],
    "name": "μ TOUGH-6000 / STYLUS TOUGH-6000",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2009,
    "version": "1.1",
    "version_inferred": false,
@@ -1591,7 +1591,7 @@
     "STYLUS TOUGH-8000"
    ],
    "name": "μ TOUGH-8000 / STYLUS TOUGH-8000",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2009,
    "version": "",
    "version_inferred": false,
@@ -1612,7 +1612,7 @@
     "STYLUS 9000"
    ],
    "name": "μ9000 / STYLUS 9000",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2009,
    "version": "",
    "version_inferred": false,
@@ -1633,7 +1633,7 @@
     "STYLUS TOUGH-6010"
    ],
    "name": "μ TOUGH-6010 / STYLUS TOUGH-6010",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2009,
    "version": "",
    "version_inferred": false,
@@ -1654,7 +1654,7 @@
     "STYLUS 7000"
    ],
    "name": "μ7000 / STYLUS 7000",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2009,
    "version": "1.1",
    "version_inferred": false,
@@ -1675,7 +1675,7 @@
     "STYLUS TOUGH-6020"
    ],
    "name": "µ TOUGH-6020 / STYLUS TOUGH-6020",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2010,
    "version": "1.1",
    "version_inferred": false,
@@ -1696,7 +1696,7 @@
     "STYLUS TOUGH-8010"
    ],
    "name": "µ TOUGH-8010 / STYLUS TOUGH-8010",
-   "series": "μ / STYLUS",
+   "series": "μ / STYLUS Series",
    "year": 2010,
    "version": "1.1",
    "version_inferred": false,

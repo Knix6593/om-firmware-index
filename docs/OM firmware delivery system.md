@@ -306,7 +306,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 | E-600 | 2009 | — | No | — |  | `OLY_E073` |
 | E-5 | 2010 | 1.3 | Yes | `OLY_E_079_1300_0000_0000.BIN` | [link](https://support.jp.omsystem.com/en/support/imsg/digicamera/download/software/firm/e1/e5.html) | `OLY_E079` |
 
-## μ / STYLUS
+## μ / STYLUS Series
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|
