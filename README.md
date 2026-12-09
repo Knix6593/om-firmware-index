@@ -8,7 +8,7 @@ A static, searchable index of Olympus / OM System camera firmware: browse by ser
 
 - `docs/OM firmware delivery system.md` is the editable source of truth.
 - `python scripts/build_data.py` parses its "Section #5: Indexed Cameras" tables into `data/models.json` (and `data/models.js`, which lets the page also work when opened from disk).
-- `index.html`, `assets/` is plain HTML/CSS/JS with no build step or dependencies.
+- `index.html` is the landing page; `browse.html` is the searchable index. Both, and `assets/`, are plain HTML/CSS/JS with no build step or dependencies.
 
 ## Preview locally
 

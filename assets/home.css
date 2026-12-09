@@ -1,0 +1,133 @@
+:root{
+  --graphite:#1c1f1e; --graphite-2:#262a28;
+  --paper:#eeeadf; --paper-2:#e4ddc9;
+  --brass:#a8752f; --brass-light:#c99455;
+  --patina:#4c7470;
+  --ink:#1c1f1e; --mute:#6b6457;
+  --line:#c9c2ae;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#1c1f1e; --paper-2:#242825; --ink:#eeeadf; --mute:#a39d8c; --line:#3a3a33; --graphite:#eeeadf; --graphite-2:#e4ddc9; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:"IBM Plex Sans",system-ui,sans-serif; line-height:1.55;
+}
+code, .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+a{color:inherit}
+h1,h2,h3{font-weight:600; letter-spacing:-.01em}
+main{max-width:1040px; margin:0 auto; padding:0 20px}
+
+/* site header */
+header.site{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:22px 24px; max-width:1040px; margin:0 auto;
+}
+header.site .mark{font-weight:600; font-size:1.05rem}
+header.site nav a{margin-left:22px; text-decoration:none; color:var(--mute); font-size:.95rem; border-bottom:1px solid transparent}
+header.site nav a:hover{color:var(--ink); border-color:var(--brass)}
+
+/* hero */
+.hero{
+  display:grid; grid-template-columns:1.1fr 1fr; gap:48px;
+  align-items:center; padding:28px 0 56px;
+}
+.hero h1{font-size:2.3rem; line-height:1.18; margin:0 0 18px; max-width:18ch}
+.hero .lede{color:var(--mute); max-width:46ch; margin:0 0 26px}
+.cta-row{display:flex; gap:14px; flex-wrap:wrap}
+.cta{
+  display:inline-block; padding:11px 18px; border-radius:3px; text-decoration:none;
+  font-size:.95rem; border:1px solid var(--line); color:var(--ink);
+}
+.cta.primary{background:var(--brass); border-color:var(--brass); color:#fff8ee}
+.cta.primary:hover{background:var(--brass-light); border-color:var(--brass-light)}
+.cta:not(.primary):hover{border-color:var(--brass)}
+
+/* filename anatomy diagram */
+.anatomy{background:var(--graphite-2); border:1px solid var(--line); border-radius:4px; padding:26px 22px 18px}
+@media (prefers-color-scheme: dark){ .anatomy{background:#15171a} }
+.anatomy-grid{
+  font-family:"IBM Plex Mono",monospace; font-size:1.05rem; letter-spacing:.01em;
+  white-space:nowrap; overflow-x:auto; padding-bottom:4px;
+}
+.anatomy-grid .tok{padding:2px 1px}
+.anatomy-grid .sep{color:#8a8277}
+.anatomy-grid .maker{color:var(--brass-light); font-weight:600}
+.anatomy-grid .kind{color:#d9a86b}
+.anatomy-grid .model{color:#f4ead8; font-weight:600}
+.anatomy-grid .ver{color:#8fb9b4}
+.anatomy-grid .f1,.anatomy-grid .f2{color:#6f7572}
+.anatomy-grid .ext{color:#6f7572}
+.anatomy-labels{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:16px; border-top:1px solid #3a3d3a; padding-top:14px}
+.lbl{color:#cfc9bc; font-size:.82rem; position:relative; padding-top:10px}
+.lbl i{position:absolute; top:0; left:0; width:18px; height:2px; background:var(--brass)}
+.lbl b{display:block; color:#f4ead8; font-size:.85rem; margin-bottom:2px}
+.anatomy-cap{color:#9a9488; font-size:.8rem; margin:16px 0 0}
+
+/* stats */
+.stats{
+  display:flex; flex-wrap:wrap; gap:0; border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  padding:22px 0; margin-bottom:56px;
+}
+.stat{flex:1 1 150px; padding:4px 18px; border-left:1px solid var(--line)}
+.stat:first-child{border-left:none; padding-left:0}
+.stat b{display:block; font-family:"IBM Plex Mono",monospace; font-size:1.9rem; font-weight:600; color:var(--brass)}
+.stat span{color:var(--mute); font-size:.85rem}
+
+/* section shared */
+section.how, section.facts, section.gallery{margin-bottom:64px}
+h2{font-size:1.5rem; margin:0 0 8px}
+.section-lede{color:var(--mute); max-width:60ch; margin:0 0 30px}
+
+/* how it works steps */
+.steps{list-style:none; margin:0; padding:0; display:grid; gap:26px}
+.steps li{display:grid; grid-template-columns:36px 1fr; gap:16px}
+.steps .n{
+  width:36px; height:36px; border-radius:50%; border:1px solid var(--brass); color:var(--brass);
+  display:flex; align-items:center; justify-content:center; font-family:"IBM Plex Mono",monospace; font-size:.95rem;
+}
+.steps h3{margin:2px 0 6px; font-size:1.05rem}
+.steps p{margin:0; color:var(--ink)}
+.steps code{background:var(--paper-2); padding:1px 5px; border-radius:3px; font-size:.88em}
+.how-foot{color:var(--mute); font-size:.9rem; margin-top:28px; max-width:70ch}
+.how-foot a{color:var(--patina); text-decoration:underline}
+
+/* timeline */
+.timeline{list-style:none; margin:0; padding:0; border-left:2px solid var(--line); margin-left:6px}
+.timeline li{position:relative; padding:0 0 28px 28px}
+.timeline li::before{
+  content:""; position:absolute; left:-7px; top:4px; width:12px; height:12px; border-radius:50%;
+  background:var(--paper); border:2px solid var(--brass);
+}
+.timeline li:last-child{padding-bottom:0}
+.timeline .year{font-family:"IBM Plex Mono",monospace; color:var(--brass); font-size:.85rem; display:block; margin-bottom:4px}
+.timeline h3{margin:0 0 4px; font-size:1.05rem}
+.timeline p{margin:0; color:var(--mute); max-width:62ch}
+
+/* gallery placeholder */
+.frames{display:grid; grid-template-columns:repeat(4,1fr); gap:12px}
+.frame{
+  aspect-ratio:4/3; border:1px dashed var(--line); border-radius:4px;
+  background:
+    repeating-linear-gradient(45deg, transparent 0 10px, var(--paper-2) 10px 11px);
+}
+@media (max-width:640px){ .frames{grid-template-columns:repeat(2,1fr)} }
+
+/* footer */
+footer{border-top:1px solid var(--line); color:var(--mute); font-size:.85rem; max-width:1040px; margin:0 auto; padding:26px 20px 48px}
+footer p{margin:0 0 8px}
+footer .links a{color:var(--patina); text-decoration:underline}
+
+@media (max-width:760px){
+  header.site{flex-direction:column; align-items:flex-start; gap:10px}
+  header.site nav a{margin:0 16px 0 0}
+  .hero{grid-template-columns:1fr; gap:34px}
+  .hero h1{font-size:1.8rem; max-width:none}
+  .anatomy-labels{grid-template-columns:repeat(2,1fr)}
+  .stats{flex-direction:column}
+  .stat{border-left:none; border-top:1px solid var(--line); padding:14px 0}
+  .stat:first-child{border-top:none}
+}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }

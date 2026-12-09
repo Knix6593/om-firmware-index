@@ -4,6 +4,7 @@
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
 header,main,footer{max-width:1100px;margin:0 auto;padding:0 16px}
 h1{margin:24px 0 4px;font-size:1.6rem}.sub{color:var(--mute);margin:0 0 16px}
+.back{margin:20px 0 0;font-size:.85rem}.back a{color:var(--mute);text-decoration:none}.back a:hover{color:var(--acc)}
 a{color:var(--acc)}
 .controls{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);z-index:2}
 #q{width:100%;padding:10px 12px;font:inherit;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
