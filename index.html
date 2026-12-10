@@ -15,6 +15,7 @@
   <span class="mark">OM&nbsp;Firmware&nbsp;Index</span>
   <nav>
     <a href="browse.html">Browse</a>
+    <a href="#cameras">Cameras</a>
     <a href="#how-it-works">How it works</a>
     <a href="#facts">Milestones</a>
   </nav>
@@ -55,6 +56,37 @@
     <div class="stat"><b>3</b><span>maker codes found<br>(OLY · SAN · PRE)</span></div>
     <div class="stat"><b>104</b><span>still download today</span></div>
     <div class="stat"><b>23</b><span>series catalogued</span></div>
+  </section>
+
+  <section class="gallery" id="cameras">
+    <h2>Cameras from the index</h2>
+    <p class="section-lede">Sample photos for now, standing in for the real thing — <a
+      href="https://github.com/Knix6593/om-firmware-index/issues">open an issue</a> with a photo of
+      yours and its model, and it replaces one here.</p>
+
+    <div class="carousel" id="carousel">
+      <button class="car-btn prev" type="button" aria-label="Previous camera">&#8249;</button>
+      <div class="car-track" tabindex="0" aria-roledescription="carousel">
+        <figure class="slide">
+          <img src="assets/img/sample-om-d-e-m5.jpg" alt="Olympus OM-D E-M5 with the 12-50mm kit lens" loading="lazy">
+          <figcaption><b>OM-D E-M5</b><span>2012 · E-M5 Series</span></figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="assets/img/sample-pen-e-pl7.jpg" alt="Olympus PEN E-PL7 with a 25mm f/1.8 lens" loading="lazy">
+          <figcaption><b>PEN E-PL7</b><span>2014 · PEN Lite</span></figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="assets/img/sample-bridge.jpg" alt="An Olympus bridge camera with a ZUIKO lens, model unconfirmed" loading="lazy">
+          <figcaption><b>Olympus bridge camera</b><span>model unconfirmed from this photo</span></figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="assets/img/sample-fe.jpg" alt="A teal Olympus FE series compact camera" loading="lazy">
+          <figcaption><b>FE series compact</b><span>model unconfirmed from this photo</span></figcaption>
+        </figure>
+      </div>
+      <button class="car-btn next" type="button" aria-label="Next camera">&#8250;</button>
+      <div class="car-dots" role="tablist" aria-label="Choose camera"></div>
+    </div>
   </section>
 
   <section class="how" id="how-it-works">
@@ -149,19 +181,6 @@
     </ol>
   </section>
 
-  <section class="gallery">
-    <h2>Camera snapshots</h2>
-    <p class="section-lede">A place for photos of the cameras this index covers, from the people who
-      still own them. Empty for now — <a href="https://github.com/Knix6593/om-firmware-index/issues">open
-      an issue</a> with a photo and its model to be the first.</p>
-    <div class="frames" aria-hidden="true">
-      <div class="frame"></div>
-      <div class="frame"></div>
-      <div class="frame"></div>
-      <div class="frame"></div>
-    </div>
-  </section>
-
 </main>
 
 <footer>
@@ -177,5 +196,6 @@
     and Mods</a></p>
 </footer>
 
+<script src="assets/carousel.js"></script>
 </body>
 </html>
