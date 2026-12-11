@@ -288,7 +288,7 @@ Most values were first inferred: the maker from the folder, and the model from t
 |---|---|---|---|---|---|---|
 | AIR A01 | 2015 | 1.4 | Yes | `OLY_E_117_1400_0000_0000.BIN` | [link](https://dl01.om-digitalsolutions.net/ww/ud2/ENU/0001/1170/index04a.html) | `OLY_E117` |
 
-## Four Thirds DSLR
+## E-System
 
 | Model | Year | Version | Download | Firmware filename | Information page | Maker and model |
 |---|---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-09",
+  "generated": "2026-12-11",
   "count": 159,
   "source_file": "docs/OM firmware delivery system.md"
  },
@@ -695,7 +695,7 @@
     "E-300"
    ],
    "name": "E-300",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2004,
    "version": "1.5",
    "version_inferred": false,
@@ -715,7 +715,7 @@
     "E-500"
    ],
    "name": "E-500",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2005,
    "version": "1.3",
    "version_inferred": false,
@@ -735,7 +735,7 @@
     "E-330"
    ],
    "name": "E-330",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2006,
    "version": "1.3",
    "version_inferred": false,
@@ -755,7 +755,7 @@
     "E-400"
    ],
    "name": "E-400",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2006,
    "version": "1.2",
    "version_inferred": false,
@@ -775,7 +775,7 @@
     "E-510"
    ],
    "name": "E-510",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2007,
    "version": "1.3",
    "version_inferred": false,
@@ -795,7 +795,7 @@
     "E-3"
    ],
    "name": "E-3",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2007,
    "version": "1.4",
    "version_inferred": false,
@@ -815,7 +815,7 @@
     "E-410"
    ],
    "name": "E-410",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2007,
    "version": "1.3",
    "version_inferred": false,
@@ -835,7 +835,7 @@
     "E-420"
    ],
    "name": "E-420",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2008,
    "version": "1.1*",
    "version_inferred": true,
@@ -855,7 +855,7 @@
     "E-520"
    ],
    "name": "E-520",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2008,
    "version": "1.1",
    "version_inferred": false,
@@ -875,7 +875,7 @@
     "E-30"
    ],
    "name": "E-30",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2008,
    "version": "1.1",
    "version_inferred": false,
@@ -895,7 +895,7 @@
     "E-620"
    ],
    "name": "E-620",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2009,
    "version": "",
    "version_inferred": false,
@@ -915,7 +915,7 @@
     "E-600"
    ],
    "name": "E-600",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2009,
    "version": "",
    "version_inferred": false,
@@ -935,7 +935,7 @@
     "E-5"
    ],
    "name": "E-5",
-   "series": "Four Thirds DSLR",
+   "series": "E-System",
    "year": 2010,
    "version": "1.3",
    "version_inferred": false,
