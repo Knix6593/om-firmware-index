@@ -4,196 +4,55 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OM Firmware Index</title>
-<meta name="description" content="An independent archive of Olympus / OM System camera firmware: how the update service works, what it has served since 2001, and an index you can search.">
+<meta name="description" content="All things about Olympus / OM System Firmware: a breakdown of the official update process, list of known available firmware binaries, and fun facts about the cameras.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="assets/home.css">
 </head>
-<body>
+<body class="landing">
 
-<header class="site">
-  <span class="mark">OM&nbsp;Firmware&nbsp;Index</span>
-  <nav>
-    <a href="browse.html">Browse</a>
-    <a href="#cameras">Cameras</a>
-    <a href="#how-it-works">How it works</a>
-    <a href="#facts">Milestones</a>
-  </nav>
-</header>
+<main class="landing-shell">
 
-<main>
+  <header class="landing-hero">
+    <h1><span>OM Firmware Index</span></h1>
+    <p class="lede">All things about Olympus / OM System Firmware. Contains a breakdown of the official update process, list of known available firmware binaries, and maybe a bit of fun facts about the cameras themselves.</p>
+  </header>
 
-  <section class="hero">
-    <div class="hero-text">
-      <h1>Every firmware file Olympus ever named,<br>read back out of its own filename.</h1>
-      <p class="lede">An independent, unofficial record of what the Olympus / OM System firmware update
-      service has served — and still serves — for 159 cameras going back to 2001. Not run by Olympus
-      or OM Digital Solutions; nothing here is downloaded or redistributed, only indexed.</p>
-      <div class="cta-row">
-        <a class="cta primary" href="browse.html">Browse the index →</a>
-        <a class="cta" href="#how-it-works">See how a request works</a>
-      </div>
-    </div>
-
-    <div class="anatomy" aria-label="Anatomy of a firmware filename">
-      <div class="anatomy-grid">
-        <span class="tok maker">OLY</span><span class="tok sep">_</span><span class="tok kind">E</span><span class="tok sep">_</span><span class="tok model">097</span><span class="tok sep">_</span><span class="tok ver">2300</span><span class="tok sep">_</span><span class="tok f1">0000</span><span class="tok sep">_</span><span class="tok f2">0000</span><span class="tok ext">.BIN</span>
-      </div>
-      <div class="anatomy-labels">
-        <div class="lbl maker"><i></i><b>Maker</b><span>Olympus-designed</span></div>
-        <div class="lbl kind"><i></i><b>Kind</b><span>camera body</span></div>
-        <div class="lbl model"><i></i><b>Model</b><span>OM-D E-M5</span></div>
-        <div class="lbl ver"><i></i><b>Version</b><span>2.3, build 00</span></div>
-      </div>
-      <p class="anatomy-cap">The update service's actual current offer for the OM-D E-M5 Mark I. Six
-        fields, one archive.</p>
+  <section class="strip-wrap" aria-label="Community camera showcase">
+    <div class="strip-track" id="carousel">
+      <figure class="strip-item">
+        <img src="assets/img/sample-om-d-e-m5.jpg" alt="Olympus OM-D E-M5 with the 12-50mm kit lens">
+        <figcaption><b>E-M5</b><span>2012 · OM-D</span></figcaption>
+      </figure>
+      <figure class="strip-item">
+        <img src="assets/img/sample-pen-e-pl7.jpg" alt="Olympus PEN E-PL7 with a 25mm f/1.8 lens">
+        <figcaption><b>E-PL7</b><span>2014 · PEN Lite</span></figcaption>
+      </figure>
+      <figure class="strip-item">
+        <img src="assets/img/sample-e-300.jpg" alt="Olympus E-300 with its kit ZUIKO DIGITAL zoom lens">
+        <figcaption><b>E-300</b><span>2004 · Four Thirds DSLR</span></figcaption>
+      </figure>
+      <figure class="strip-item">
+        <img src="assets/img/sample-fe.jpg" alt="A teal Olympus FE series compact camera">
+        <figcaption><b>FE series compact</b><span>Compact · Sample</span></figcaption>
+      </figure>
     </div>
   </section>
 
   <section class="stats" aria-label="Index coverage">
-    <div class="stat"><b>159</b><span>models indexed</span></div>
-    <div class="stat"><b>24</b><span>years, 2001–2025</span></div>
-    <div class="stat"><b>3</b><span>maker codes found<br>(OLY · SAN · PRE)</span></div>
-    <div class="stat"><b>104</b><span>still download today</span></div>
-    <div class="stat"><b>23</b><span>series catalogued</span></div>
+    <div class="stat"><span>Models indexed:</span><b>159</b></div>
+    <div class="stat"><span>Downloadable firmware:</span><b>104</b></div>
   </section>
 
-  <section class="gallery" id="cameras">
-    <h2>Cameras from the index</h2>
-    <p class="section-lede">Sample photos for now, standing in for the real thing — <a
-      href="https://github.com/Knix6593/om-firmware-index/issues">open an issue</a> with a photo of
-      yours and its model, and it replaces one here.</p>
-
-    <div class="carousel" id="carousel">
-      <button class="car-btn prev" type="button" aria-label="Previous camera">&#8249;</button>
-      <div class="car-track" tabindex="0" aria-roledescription="carousel">
-        <figure class="slide">
-          <img src="assets/img/sample-om-d-e-m5.jpg" alt="Olympus OM-D E-M5 with the 12-50mm kit lens" loading="lazy">
-          <figcaption><b>OM-D E-M5</b><span>2012 · E-M5 Series</span></figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/img/sample-pen-e-pl7.jpg" alt="Olympus PEN E-PL7 with a 25mm f/1.8 lens" loading="lazy">
-          <figcaption><b>PEN E-PL7</b><span>2014 · PEN Lite</span></figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/img/sample-e-300.jpg" alt="Olympus E-300 with its kit ZUIKO DIGITAL zoom lens" loading="lazy">
-          <figcaption><b>E-300</b><span>2004 · Four Thirds DSLR</span></figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/img/sample-fe.jpg" alt="A teal Olympus FE series compact camera" loading="lazy">
-          <figcaption><b>FE series compact</b><span>model unconfirmed from this photo</span></figcaption>
-        </figure>
-      </div>
-      <button class="car-btn next" type="button" aria-label="Next camera">&#8250;</button>
-      <div class="car-dots" role="tablist" aria-label="Choose camera"></div>
-    </div>
-  </section>
-
-  <section class="how" id="how-it-works">
-    <h2>How the update actually works</h2>
-    <p class="section-lede">Underneath the "Check for firmware update" button is a small, plain protocol —
-      the same one whether the hardware is a camera body or a lens.</p>
-
-    <ol class="steps">
-      <li>
-        <span class="n">1</span>
-        <div>
-          <h3>The client builds a <code>hard_code</code></h3>
-          <p>A 16-character string: a 3-letter maker code, a 1-letter hardware kind, a 3-digit model
-            number, then nine zeros. <code>OLYE097000000000</code> means "Olympus, camera, model 097" —
-            the OM-D E-M5 above.</p>
-        </div>
-      </li>
-      <li>
-        <span class="n">2</span>
-        <div>
-          <h3>It's posted as XML</h3>
-          <p>A <code>firmware_demand</code> document — the hard_code, a serial number, the camera's
-            current firmware version, and the device's language — goes to the update server over
-            HTTPS. No account, no login: the hard_code alone identifies the hardware.</p>
-        </div>
-      </li>
-      <li>
-        <span class="n">3</span>
-        <div>
-          <h3>The server replies with one offer</h3>
-          <p>If it has something newer, the XML reply names one file, its version, and its size — never
-            a choice of versions. The filename itself carries every field from step 1, plus the version
-            and two still-unexplained fields, always zero in every reply this project has seen.</p>
-        </div>
-      </li>
-      <li>
-        <span class="n">4</span>
-        <div>
-          <h3>Lenses ask the same way</h3>
-          <p>Micro Four Thirds and Four Thirds lenses use maker codes <code>0003</code>/<code>0004</code>
-            instead of a camera's <code>0001</code>/<code>0002</code>/<code>0007</code>, but the request,
-            the reply, and the filename shape are identical. A firmware update, from the protocol's point
-            of view, doesn't know if it's updating glass or a sensor.</p>
-        </div>
-      </li>
-    </ol>
-    <p class="how-foot">This is reverse-engineered from the service's own public traffic, by testing it
-      model by model — it isn't documentation Olympus or OM Digital Solutions published. The
-      <a href="docs/OM%20firmware%20delivery%20system.md">full technical reference</a> has every field,
-      every irregularity, and every source.</p>
-  </section>
-
-  <section class="facts" id="facts">
-    <h2>Six points on the timeline</h2>
-    <p class="section-lede">A few models this index covers that moved the firmware, the hardware, or
-      both.</p>
-    <ol class="timeline">
-      <li>
-        <span class="year">2001</span>
-        <div><h3>E-20</h3><p>The oldest model with a confirmed maker-and-model code in this index — a
-          high-end 5-megapixel bridge camera, already using the same six-field filename shape every
-          model since has used.</p></div>
-      </li>
-      <li>
-        <span class="year">2009</span>
-        <div><h3>PEN E-P1</h3><p>Revived a 1959 half-frame film name for one of the first Micro Four
-          Thirds mirrorless cameras — the body style this index now has the most series for.</p></div>
-      </li>
-      <li>
-        <span class="year">2012</span>
-        <div><h3>OM-D E-M5</h3><p>Introduced 5-axis in-body stabilization, a 16-megapixel Sony
-          IMX109 sensor, and weather sealing on a Micro Four Thirds body for the first time.</p></div>
-      </li>
-      <li>
-        <span class="year">2015</span>
-        <div><h3>AIR A01</h3><p>An Android-powered, lens-shaped camera "module" with no screen of its
-          own — the only model in this index whose firmware runs an entire separate operating
-          system.</p></div>
-      </li>
-      <li>
-        <span class="year">2017</span>
-        <div><h3>TG-5 工一郎 (Kouichirou Edition)</h3><p>A limited-run Tough variant with its own,
-          separate firmware build — one of only a handful of special editions this survey found
-          indexed under their own model number.</p></div>
-      </li>
-      <li>
-        <span class="year">Every year</span>
-        <div><h3>Three names in every filename</h3><p>Every camera in this index carries one of three
-          maker codes — <code>OLY</code>, <code>SAN</code>, or <code>PRE</code> — a quiet record of
-          whether Olympus, Sanyo, or Premier actually built the electronics inside.</p></div>
-      </li>
-    </ol>
-  </section>
+  <div class="cta-row">
+    <a class="cta primary" href="browse.html">Browse the index</a>
+    <a class="cta" href="update-process.html">Update Process Breakdown</a>
+  </div>
 
 </main>
 
-<footer>
-  <p>Unofficial, independent research. Olympus and OM System are trademarks of their owners; this project
-    is not affiliated with or endorsed by them. No firmware files are hosted here.</p>
-  <p>Rebranded models (FE / X / C): the OM servers serve only the firmware identified for the original
-    model. What is pulled from them may not install on the rebranded camera.</p>
-  <p class="links"><a href="browse.html">Browse the index</a> · <a href="CREDITS.md">Credits</a> ·
-    <a href="SOURCES.md">Sources</a> ·
-    <a href="docs/OM%20firmware%20delivery%20system.md">Full reference (Markdown)</a></p>
-  <p class="links">Related reading: <a href="https://machovec.gitlab.io/">Jiří Machovec's Personal
-    Hub</a> · <a href="https://nsud-dev.github.io/olympus-firmware-notes/index.html">Oly Firmware Notes
-    and Mods</a></p>
+<footer class="landing-footer">
+  <p>Unofficial and independent. Olympus and OM System are trademarks of their owners; no affiliation or endorsement. No firmware files are hosted or redistributed here.</p>
 </footer>
 
 <script src="assets/carousel.js"></script>

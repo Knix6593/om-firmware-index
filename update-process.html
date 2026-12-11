@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Update Process Breakdown — OM Firmware Index</title>
+<meta name="description" content="How the Olympus / OM System firmware update service works for cameras, lenses, and accessories, and how firmware filenames are structured.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/home.css">
+</head>
+<body>
+
+<header class="site">
+  <span class="mark"><a href="index.html">OM&nbsp;Firmware&nbsp;Index</a></span>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="browse.html">Browse</a>
+    <a href="update-process.html" aria-current="page">Update Process</a>
+  </nav>
+</header>
+
+<main class="page">
+
+  <section class="page-hero">
+    <div>
+      <h1>How the official update process works</h1>
+      <p class="lede">Underneath the "Check for firmware update" button is a small, plain protocol — the same one whether the hardware is a camera body, a lens, or an accessory.</p>
+    </div>
+
+    <div class="anatomy" aria-label="Anatomy of a firmware filename">
+      <div class="anatomy-grid">
+        <span class="tok maker">OLY</span><span class="tok sep">_</span><span class="tok kind">E</span><span class="tok sep">_</span><span class="tok model">097</span><span class="tok sep">_</span><span class="tok ver">2300</span><span class="tok sep">_</span><span class="tok f1">0000</span><span class="tok sep">_</span><span class="tok f2">0000</span><span class="tok ext">.BIN</span>
+      </div>
+      <div class="anatomy-labels">
+        <div class="lbl maker"><i></i><b>Maker</b><span>Olympus-designed</span></div>
+        <div class="lbl kind"><i></i><b>Kind</b><span>camera body</span></div>
+        <div class="lbl model"><i></i><b>Model</b><span>OM-D E-M5</span></div>
+        <div class="lbl ver"><i></i><b>Version</b><span>2.3, build 00</span></div>
+      </div>
+      <p class="anatomy-cap">The update service's actual current offer for the OM-D E-M5 Mark I. Six fields, one archive.</p>
+    </div>
+  </section>
+
+  <section class="how">
+    <h2>Step-by-step protocol</h2>
+    <p class="section-lede">This applies across Olympus Digital Camera Updater, OM Workspace, and the camera's own Wi-Fi / app update flow.</p>
+
+    <ol class="steps">
+      <li>
+        <span class="n">1</span>
+        <div>
+          <h3>The client builds a <code>hard_code</code></h3>
+          <p>A 16-character string: a 3-letter maker code, a 1-letter hardware kind, a 3-digit model
+            number, then nine zeros. <code>OLYE097000000000</code> means "Olympus, camera, model 097" —
+            the OM-D E-M5 above.</p>
+        </div>
+      </li>
+      <li>
+        <span class="n">2</span>
+        <div>
+          <h3>It's posted as XML</h3>
+          <p>A <code>firmware_demand</code> document — the <code>hard_code</code>, a serial number, the
+            hardware's current firmware version, and the device's language — goes to the update server
+            over HTTPS. No account, no login: the <code>hard_code</code> alone identifies the hardware.</p>
+        </div>
+      </li>
+      <li>
+        <span class="n">3</span>
+        <div>
+          <h3>The server replies with one offer</h3>
+          <p>If it has something newer, the XML reply names one file, its version, and its size — never
+            a choice of versions. The filename itself carries every field from step 1, plus the version
+            and two still-unexplained fields, always zero in every reply this project has seen.</p>
+        </div>
+      </li>
+      <li>
+        <span class="n">4</span>
+        <div>
+          <h3>Lenses and other products ask the same way</h3>
+          <p>Micro Four Thirds and Four Thirds lenses use maker/kind codes such as <code>0003</code> /
+            <code>0004</code> (and lens-specific hardware kind letters) instead of a camera's
+            <code>0001</code> / <code>0002</code> / <code>0007</code>, but the request, the reply, and
+            the filename shape are identical. From the protocol's point of view, an update doesn't care
+            whether it's updating glass, a flash, or a camera body.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="how">
+    <h2>Filename naming scheme</h2>
+    <p class="section-lede">Every binary served by the update service follows a six-field naming convention: <code>MAKER_KIND_MODEL_VER_F1_F2.BIN</code>.</p>
+
+    <table class="scheme-table">
+      <thead>
+        <tr><th>Field</th><th>Example</th><th>Meaning</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>MAKER</code></td><td><code>OLY</code> · <code>SAN</code> · <code>PRE</code></td><td>3-letter manufacturer code indicating whether Olympus, Sanyo, or Premier built the electronics inside.</td></tr>
+        <tr><td><code>KIND</code></td><td><code>E</code> (camera body)</td><td>1-letter hardware class distinguishing camera bodies from lenses and accessories.</td></tr>
+        <tr><td><code>MODEL</code></td><td><code>097</code></td><td>3-digit numeric model identifier (e.g. <code>097</code> for the OM-D E-M5).</td></tr>
+        <tr><td><code>VER</code></td><td><code>2300</code></td><td>4-digit firmware version and build number (<code>2300</code> = v2.3, build 00).</td></tr>
+        <tr><td><code>F1_F2</code></td><td><code>0000_0000</code></td><td>Two 4-digit trailing fields, consistently zero across observed server replies.</td></tr>
+      </tbody>
+    </table>
+
+    <p class="how-foot">This is reverse-engineered from the service's own public traffic, by testing it
+      model by model — it isn't documentation Olympus or OM Digital Solutions published. The
+      <a href="docs/OM%20firmware%20delivery%20system.md">full technical reference</a> has every field,
+      every irregularity, and every source.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Unofficial, independent research. Olympus and OM System are trademarks of their owners; this project
+    is not affiliated with or endorsed by them. No firmware files are hosted here.</p>
+  <p class="links"><a href="index.html">Home</a> · <a href="browse.html">Browse the index</a> · <a href="CREDITS.md">Credits</a> ·
+    <a href="SOURCES.md">Sources</a> ·
+    <a href="docs/OM%20firmware%20delivery%20system.md">Full reference (Markdown)</a></p>
+  <p class="links">Related reading: <a href="https://machovec.gitlab.io/">Jiří Machovec's Personal
+    Hub</a> · <a href="https://nsud-dev.github.io/olympus-firmware-notes/index.html">Oly Firmware Notes
+    and Mods</a></p>
+</footer>
+
+</body>
+</html>
