@@ -1,5 +1,6 @@
 :root{
   --blue:#1b3f91; --blue-deep:#0a1c4d; --blue-panel:#122a63; --blue-light:#5b82d6;
+  --blue-ink:#1b3f91;
   --yellow:#f0b429; --yellow-light:#ffd666;
   --paper:#ffffff; --paper-2:#eef1f8;
   --ink:#10182c; --mute:#5b6477;
@@ -7,7 +8,7 @@
 }
 @media (prefers-color-scheme: dark){
   :root{ --paper:#0b1226; --paper-2:#111a33; --ink:#f0f3fa; --mute:#a7b0c9; --line:#263056;
-    --blue-light:#7fa0e8; }
+    --blue-light:#7fa0e8; --blue-ink:#7fa0e8; }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -162,7 +163,7 @@ body.landing{
   font-size:clamp(1.45rem, 2.5vw, 1.95rem);
   font-weight:600;
   line-height:1.15;
-  color:var(--blue);
+  color:var(--blue-ink);
   margin-top:4px;
 }
 .stat span{
@@ -207,8 +208,8 @@ body.landing{
   border-color:#2a52ad;
 }
 .cta:not(.primary):hover{
-  border-color:var(--blue);
-  color:var(--blue);
+  border-color:var(--blue-ink);
+  color:var(--blue-ink);
 }
 
 /* Landing footer */
@@ -286,14 +287,14 @@ h2{font-size:1.45rem; margin:0 0 8px}
 .steps{list-style:none; margin:0; padding:0; display:grid; gap:26px}
 .steps li{display:grid; grid-template-columns:36px 1fr; gap:16px}
 .steps .n{
-  width:36px; height:36px; border-radius:50%; border:1px solid var(--blue); color:var(--blue);
+  width:36px; height:36px; border-radius:50%; border:1px solid var(--blue-ink); color:var(--blue-ink);
   display:flex; align-items:center; justify-content:center; font-family:"IBM Plex Mono",monospace; font-size:.95rem;
 }
 .steps h3{margin:2px 0 6px; font-size:1.05rem}
 .steps p{margin:0; color:var(--ink)}
 .steps code{background:var(--paper-2); padding:1px 5px; border-radius:3px; font-size:.88em}
 .how-foot{color:var(--mute); font-size:.9rem; margin-top:28px; max-width:72ch}
-.how-foot a{color:var(--blue); text-decoration:underline}
+.how-foot a{color:var(--blue-ink); text-decoration:underline}
 
 .scheme-table{
   width:100%; border-collapse:collapse; margin-top:18px; font-size:.92rem;
@@ -307,4 +308,4 @@ h2{font-size:1.45rem; margin:0 0 8px}
 /* subpage footer */
 footer.site-footer{border-top:1px solid var(--line); color:var(--mute); font-size:.85rem; max-width:1040px; margin:0 auto; padding:26px 20px 48px}
 footer.site-footer p{margin:0 0 8px}
-footer.site-footer .links a{color:var(--blue); text-decoration:underline}
+footer.site-footer .links a{color:var(--blue-ink); text-decoration:underline}
