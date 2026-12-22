@@ -120,10 +120,11 @@ body.landing{
   height:100%;
   object-fit:cover;
   object-position:center;
+  transform:scale(var(--s, 1)) translate(var(--tx, 0%), var(--ty, 0%));
   transition:transform .45s ease;
 }
 .strip-item:hover img{
-  transform:scale(1.04);
+  transform:scale(calc(var(--s, 1) * 1.04)) translate(var(--tx, 0%), var(--ty, 0%));
 }
 .strip-item figcaption{
   position:absolute;
