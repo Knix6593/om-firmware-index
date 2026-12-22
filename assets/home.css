@@ -5,10 +5,11 @@
   --paper:#ffffff; --paper-2:#eef1f8;
   --ink:#10182c; --mute:#5b6477;
   --line:#d9deea;
+  --stat-num:var(--blue);
 }
 @media (prefers-color-scheme: dark){
   :root{ --paper:#0b1226; --paper-2:#111a33; --ink:#f0f3fa; --mute:#a7b0c9; --line:#263056;
-    --blue-light:#7fa0e8; --blue-ink:#7fa0e8; }
+    --blue-light:#7fa0e8; --blue-ink:#7fa0e8; --stat-num:#ffffff; }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -106,8 +107,8 @@ body.landing{
 }
 .strip-item{
   flex:0 0 auto;
-  width:clamp(210px, 20vw, 310px);
-  height:clamp(135px, 23vh, 225px);
+  height:clamp(145px, 23vh, 225px);
+  aspect-ratio:4 / 3;
   margin:0;
   position:relative;
   overflow:hidden;
@@ -118,6 +119,7 @@ body.landing{
   width:100%;
   height:100%;
   object-fit:cover;
+  object-position:center;
   transition:transform .45s ease;
 }
 .strip-item:hover img{
@@ -163,7 +165,11 @@ body.landing{
   font-size:clamp(1.45rem, 2.5vw, 1.95rem);
   font-weight:600;
   line-height:1.15;
+<<<<<<< HEAD
   color:var(--blue-ink);
+=======
+  color:var(--stat-num);
+>>>>>>> a2a0020 (Enforce 4:3 carousel framing, white dark-mode stat counters, add mju 1050 SW)
   margin-top:4px;
 }
 .stat span{
