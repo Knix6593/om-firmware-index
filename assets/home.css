@@ -39,7 +39,7 @@ body.landing{
   flex-direction:column;
   align-items:center;
   justify-content:space-between;
-  padding:clamp(10px, 1.8vh, 20px) 0 clamp(8px, 1.5vh, 16px);
+  padding:clamp(22px, 3.8vh, 40px) 0 clamp(8px, 1.5vh, 16px);
   gap:clamp(8px, 1.5vh, 16px);
 }
 .landing-hero{
@@ -217,6 +217,69 @@ body.landing{
 .cta:not(.primary):hover{
   border-color:var(--blue-ink);
   color:var(--blue-ink);
+}
+
+/* Lower group: stats + buttons + credit */
+.landing-lower{
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:clamp(10px, 1.7vh, 16px);
+}
+.discord-credit{
+  margin:0;
+  color:var(--mute);
+  font-size:.82rem;
+  text-align:center;
+  padding:0 20px;
+}
+.discord-credit a{
+  color:var(--blue-ink);
+  text-decoration:underline;
+}
+
+/* Camera hover popover */
+.cam-popover{
+  position:fixed;
+  z-index:40;
+  width:min(320px, calc(100vw - 24px));
+  padding:11px 14px;
+  border-radius:4px;
+  background:var(--paper);
+  color:var(--ink);
+  border:1px solid var(--line);
+  border-top:3px solid var(--yellow);
+  box-shadow:0 10px 28px rgba(10, 20, 48, .18);
+  pointer-events:none;
+  opacity:0;
+  transform:translateY(4px);
+  transition:opacity .15s ease, transform .15s ease;
+}
+.cam-popover.is-open{
+  opacity:1;
+  transform:translateY(0);
+}
+.cam-popover-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:10px;
+  margin-bottom:4px;
+}
+.cam-popover-head b{font-size:.94rem; font-weight:600}
+.cam-popover-head span{font-family:"IBM Plex Mono",monospace; font-size:.74rem; color:var(--mute); white-space:nowrap}
+.cam-popover-specs{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:.74rem;
+  color:var(--blue-ink);
+  margin-bottom:5px;
+}
+.cam-popover-note{
+  margin:0;
+  font-size:.82rem;
+  line-height:1.42;
+  color:var(--mute);
 }
 
 /* Landing footer */

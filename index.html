@@ -20,7 +20,7 @@
 
   <section class="strip-wrap" aria-label="Community camera showcase">
     <div class="strip-track" id="carousel">
-      <figure class="strip-item">
+      <figure class="strip-item" data-specs="16.1 MP Live MOS · Micro Four Thirds" data-highlight="First Micro Four Thirds body with 5-axis in-body image stabilization and weather sealing.">
         <img src="assets/img/sample-om-d-e-m5.jpg" alt="Olympus OM-D E-M5 with the 12-50mm kit lens">
         <figcaption><b>E-M5</b><span>2012 · OM-D</span></figcaption>
       </figure>
@@ -28,7 +28,7 @@
         <img src="assets/img/sample-pen-e-pl7.jpg" alt="Olympus PEN E-PL7 with a 25mm f/1.8 lens">
         <figcaption><b>E-PL7</b><span>2014 · PEN Lite</span></figcaption>
       </figure>
-      <figure class="strip-item">
+      <figure class="strip-item" data-specs="8.0 MP Kodak FFT CCD · Four Thirds" data-highlight="Flat-top DSLR using a sideways-swinging Porro mirror viewfinder instead of a pentaprism.">
         <img src="assets/img/sample-e-300.jpg" alt="Olympus E-300 with its kit ZUIKO DIGITAL zoom lens">
         <figcaption><b>E-300</b><span>2004 · E-System DSLR</span></figcaption>
       </figure>
@@ -44,19 +44,19 @@
         <img src="assets/img/sample-pen-e-pm2.jpg" alt="Red Olympus PEN mini E-PM2 camera" style="--s:1.12;--tx:4%;--ty:-2.5%">
         <figcaption><b>E-PM2</b><span>2012 · PEN mini</span></figcaption>
       </figure>
-      <figure class="strip-item">
+      <figure class="strip-item" data-specs="16.1 MP Live MOS · Micro Four Thirds" data-highlight="Introduced 40 MP sensor-shift High-Res Shot mode and a vari-angle touchscreen.">
         <img src="assets/img/sample-om-d-e-m5-ii.jpg" alt="Rear view of a silver Olympus OM-D E-M5 Mark II with its Custom Menu on screen" style="--s:1.06;--tx:2.6%;--ty:1.2%">
         <figcaption><b>E-M5 Mark II</b><span>2015 · OM-D</span></figcaption>
       </figure>
-      <figure class="strip-item">
+      <figure class="strip-item" data-specs="20.4 MP Stacked BSI Live MOS · Micro Four Thirds" data-highlight="Classic OM film-inspired body with a dedicated Creative Dial and Computational Photography button.">
         <img src="assets/img/sample-om-3.jpg" alt="OM System OM-3 camera with 17mm f/1.8 lens">
         <figcaption><b>OM-3</b><span>2025</span></figcaption>
       </figure>
-      <figure class="strip-item">
+      <figure class="strip-item" data-specs="2.11 MP 1/2&quot; CCD · 35–105mm eq. f/2.0–2.8" data-highlight="Early Camedia compact pairing a fast f/2.0–2.8 glass zoom with full manual controls and Motion JPEG video.">
         <img src="assets/img/sample-c-2020-zoom.jpg" alt="Olympus CAMEDIA C-2020 Zoom digital camera">
         <figcaption><b>C-2020 Zoom</b><span>1999 · Camedia</span></figcaption>
       </figure>
-      <figure class="strip-item">
+      <figure class="strip-item" data-specs="16.1 MP Live MOS · Micro Four Thirds" data-highlight="First entry-level OM-D to bring 5-axis IBIS and a 2.36M-dot OLED EVF.">
         <img src="assets/img/sample-e-m10-ii.jpg" alt="Olympus OM-D E-M10 Mark II camera with 12mm f/2.0 lens">
         <figcaption><b>E-M10 Mark II</b><span>2015 · OM-D</span></figcaption>
       </figure>
@@ -67,17 +67,23 @@
     </div>
   </section>
 
-  <section class="stats" aria-label="Index coverage">
-    <div class="stat"><span>Models indexed:</span><b>159</b></div>
-    <div class="stat"><span>Downloadable firmware:</span><b>104</b></div>
-  </section>
+  <div class="landing-lower">
+    <section class="stats" aria-label="Index coverage">
+      <div class="stat"><span>Models indexed:</span><b>159</b></div>
+      <div class="stat"><span>Downloadable firmware:</span><b>104</b></div>
+    </section>
 
-  <div class="cta-row">
-    <a class="cta primary" href="browse.html">Browse the index</a>
-    <a class="cta" href="update-process.html">Update Process Breakdown</a>
+    <div class="cta-row">
+      <a class="cta primary" href="browse.html">Browse the index</a>
+      <a class="cta" href="update-process.html">Update Process Breakdown</a>
+    </div>
+
+    <p class="discord-credit">Photos from members of the <a href="https://discord.gg/gUNSYHFJPg" target="_blank" rel="noopener">Caduceus Discord</a>.</p>
   </div>
 
 </main>
+
+<div id="camera-popover" class="cam-popover" role="tooltip" hidden></div>
 
 <footer class="landing-footer">
   <p>Unofficial and independent. Olympus and OM System are trademarks of their owners; no affiliation or endorsement. No firmware files are hosted or redistributed here.</p>
