@@ -38,9 +38,9 @@ body.landing{
   display:flex;
   flex-direction:column;
   align-items:center;
-  justify-content:space-evenly;
-  padding:clamp(14px, 2.6vh, 28px) 0 clamp(10px, 2vh, 22px);
-  gap:clamp(10px, 2vh, 22px);
+  justify-content:space-between;
+  padding:clamp(10px, 1.8vh, 20px) 0 clamp(8px, 1.5vh, 16px);
+  gap:clamp(8px, 1.5vh, 16px);
 }
 .landing-hero{
   text-align:center;
@@ -48,8 +48,8 @@ body.landing{
   max-width:760px;
 }
 .landing-hero h1{
-  margin:0 0 clamp(8px, 1.4vh, 14px);
-  font-size:clamp(1.85rem, 3.6vw, 2.75rem);
+  margin:0 0 clamp(6px, 1vh, 10px);
+  font-size:clamp(1.75rem, 3.2vw, 2.5rem);
   font-weight:700;
   line-height:1.12;
 }
@@ -107,7 +107,7 @@ body.landing{
 }
 .strip-item{
   flex:0 0 auto;
-  height:clamp(145px, 23vh, 225px);
+  height:clamp(190px, 34vh, 330px);
   aspect-ratio:4 / 3;
   margin:0;
   position:relative;
